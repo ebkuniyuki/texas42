@@ -1,0 +1,17 @@
+{
+  "name": "Texas 42 Dominoes",
+  "short_name": "Texas 42",
+  "description": "Offline Texas 42 dominoes with AI opponents and themed 3D rooms.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0b0805",
+  "theme_color": "#0b0805",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
